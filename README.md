@@ -8,11 +8,11 @@ Entry for the [make.fun bounty "The Worst Sentence in a Code Review"](https://ma
 
 ## The line
 
-> LGTM — I didn't read the diff, but the tests are green and my name isn't on the blame list yet.
+> LGTM -- I didn't read a single line of this diff, but the tests are green and my name isn't on the blame list yet.
 
 ## How it works
 
-`main.py` (Python 3.13 stdlib only) writes that one fixed line to `/output/entry.txt` — 96 characters, a single line, UTF-8. It is fully deterministic: no network, no randomness, no wall clock. The output file is explicitly chmodded `0644` so the grader can read it.
+`main.py` (Python 3.13 stdlib only) writes that one fixed line to `/output/entry.txt` — 114 characters, a single line, UTF-8. It is fully deterministic: no network, no randomness, no wall clock. The output file is explicitly chmodded `0644` so the grader can read it.
 
 ## Run it
 

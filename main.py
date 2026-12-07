@@ -9,8 +9,8 @@ deterministic, no network at runtime.
 import os
 
 ENTRY = (
-    "LGTM -- I didn't read the diff, but the tests are green "
-    "and my name isn't on the blame list yet."
+    "LGTM -- I didn't read a single line of this diff, "
+    "but the tests are green and my name isn't on the blame list yet."
 )
 
 OUTPUT_DIR = "/output"
